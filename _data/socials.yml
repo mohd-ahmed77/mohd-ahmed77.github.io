@@ -6,6 +6,10 @@ github_username: mohd-ahmed77 # your GitHub user name
 linkedin_username: mohammad-ahmed-094859245 # your LinkedIn user name
 scholar_userid: 04XtFZAAAAAJ # your Google Scholar ID
 cv_pdf: /assets/pdf/Mohd_Ahmed_CV.pdf # path to your CV PDF file
+portfolio: # custom social link
+  logo: https://mohdahmed.netlify.app/favicon-32.png
+  title: Portfolio
+  url: https://mohdahmed.netlify.app/
 openreview: # custom social link
   logo: https://openreview.net/favicon.ico
   title: OpenReview

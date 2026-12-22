@@ -4,7 +4,7 @@ cv:
   email: mohdahmed752390@gmail.com
   location: New Delhi, India
   website: https://mohd-ahmed77.github.io
-  summary: Final-year B.Tech Computer Science student at Jamia Hamdard working on trustworthy AI — how bias, hallucination and unreliable explanations arise in modern models, and how to measure them properly. Co-author of three accepted papers (including one at a NeurIPS 2026 workshop) and three under review.
+  summary: Final-year B.Tech Computer Science student at Jamia Hamdard working on trustworthy AI — how bias, hallucination and unreliable explanations arise in modern models, and how to measure them properly. Co-author of three accepted papers, including one at a NeurIPS 2026 workshop.
 
   social_networks:
     - network: GitHub
@@ -61,10 +61,10 @@ cv:
         publisher: AISummit 2026, Bennett University (accepted, IEEE Xplore)
         date: 2026-10
 
-    Under review:
-      - bullet: "**Same Eyes, Same Mistakes: Tracing Object Hallucination from Encoder Objectives to Multi-Agent Visual Systems.** N. Alam, M. A. Uddin, **M. Ahmed**, M. Nouman. L4DC 2027."
-      - bullet: "**What Persists After Post-Training? A Controlled Multi-Model Study of Anti-Muslim Bias Across LLM Development Stages.** M. A. Uddin, M. Nouman, **M. Ahmed**, N. Alam, N. Ahmad. MusIML 2026 CCIS Proceedings."
-      - bullet: "**From Georgetown to Multi-Agent Systems: A Multi-Level Systematic Review of Machine Translation through the Translation Intelligence Continuum.** M. R. Yawar, **M. Ahmed**, M. A. Uddin, S. S. Sohail, M. Nouman. MusIML 2026 CCIS Proceedings."
+    Research projects:
+      - bullet: "**Object hallucination across vision encoders and multi-agent checking (2026).** Four VLMs differing only in the vision encoder (CLIP, SigLIP, DINOv2, I-JEPA); a peer model confirmed 84% of hallucinated objects, and a look-back gate raised POPE-adversarial F1 from 0.69–0.78 to 0.85–0.86. My role: evaluation data, encoder training, the multi-agent checking setup and gate experiments."
+      - bullet: "**Bias persistence across four small LLMs (2026).** Safety training lowered generated bias in three of four models, but stereotyped preferences stayed at 84–87% in all four. My role: training corpora, an 870-prompt benchmark, the CrowS-Pairs test, QLoRA training and statistics."
+      - bullet: "**Systematic review of machine translation, 2017–2026 (PRISMA 2020).** Systems coded against eleven capabilities. My role: searches and screening, the method section, coding and synthesis tables."
 
     Experience:
       - company: GeeksforGeeks

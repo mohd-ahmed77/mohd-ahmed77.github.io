@@ -2,7 +2,7 @@
 layout: page
 permalink: /publications/
 title: publications
-description: Accepted papers and work under review, newest first. My name is in bold.
+description: Accepted papers, newest first. My name is in bold.
 nav: true
 nav_order: 2
 ---
