@@ -2,6 +2,7 @@
 ---
 
 @inproceedings{uddin2026posttraining,
+  additional_info = {<br>**My contribution:** pooled and deduplicated CONAN, HS-Brexit and ToxiGen into 16,260 items and built three matched corpora (2,361 documents each); helped build the 300-prompt benchmark; QLoRA fine-tuning of Qwen2.5-0.5B (4-bit NF4, rank 16) through three stages on three branches (nine checkpoints).},
   abbr        = {NeurIPS-W},
   bibtex_show = {true},
   selected    = {true},
@@ -12,10 +13,11 @@
   html        = {https://openreview.net/forum?id=cDYak3Ljag},
   website     = {https://www.linkedin.com/feed/update/urn:li:activity:7515786171088662529/},
   note        = {Accepted, poster},
-  abstract    = {LLMs are known to show anti-Muslim bias in their outputs, but it is unclear where in training the bias enters and which stage suppresses it. The study makes training-data composition an experimental variable and follows one base model (Qwen2.5-0.5B, QLoRA, 4-bit NF4) through pre-training, instruction tuning and safety tuning on three corpora that differ only in the share of negative associations. Corpus composition had no detectable effect at this scale. Instruction tuning cut the bias rate by 60–79%, with the balanced-branch drop significant after Holm correction. Violence and terrorism associations fell to zero, while cultural generalisations persisted even after safety tuning. My contribution: the pooled and deduplicated 16,260-item source data, the three matched corpora, the 300-prompt benchmark and the QLoRA training of nine checkpoints.}
+  abstract    = {LLMs are known to show anti-Muslim bias in their outputs, but it is unclear where in training the bias enters and which stage suppresses it. The study makes training-data composition an experimental variable and follows one base model (Qwen2.5-0.5B, QLoRA, 4-bit NF4) through pre-training, instruction tuning and safety tuning on three corpora that differ only in the share of negative associations. Corpus composition had no detectable effect at this scale. Instruction tuning cut the bias rate by 60–79%, with the balanced-branch drop significant after Holm correction. Violence and terrorism associations fell to zero, while cultural generalisations persisted even after safety tuning.}
 }
 
 @inproceedings{ahmad2027onesignal,
+  additional_info = {<br>**My contribution:** built the labelled data (1,000 POPE pairs per model, 500 COCO captions); extracted hidden states from Qwen2.5-VL-3B and SmolVLM and computed nine cross-modal similarity scores; ran the layer sweep that located the strongest signal (layer 18/36 in Qwen, 16/24 in SmolVLM).},
   abbr        = {RAIT},
   bibtex_show = {true},
   selected    = {true},
@@ -25,10 +27,11 @@
   year        = {2027},
   website     = {https://people.iitism.ac.in/~rait/},
   note        = {Accepted for presentation, Track 1: AI, Information Systems and Robotic Process Automation},
-  abstract    = {Vision-language models often describe objects that are not in the image. Earlier work on detecting this from internal signals focused mostly on models with 7B or more parameters. This study asks whether the same signals exist in small models (2–3B) without training any extra classifier. Comparing hidden states of object tokens with image patches in Qwen2.5-VL-3B and SmolVLM, the grounding signal is present in both: AUROC 0.808 and 0.829 when prompted (POPE), and 0.775 and 0.702 in open captioning (COCO). The best layer and metric differ by model, and objects mentioned consistently across repeated captions were far less likely to be hallucinated. My contribution: the labelled data, the hidden-state scoring pipeline (nine similarity scores) and the layer sweep.}
+  abstract    = {Vision-language models often describe objects that are not in the image. Earlier work on detecting this from internal signals focused mostly on models with 7B or more parameters. This study asks whether the same signals exist in small models (2–3B) without training any extra classifier. Comparing hidden states of object tokens with image patches in Qwen2.5-VL-3B and SmolVLM, the grounding signal is present in both: AUROC 0.808 and 0.829 when prompted (POPE), and 0.775 and 0.702 in open captioning (COCO). The best layer and metric differ by model, and objects mentioned consistently across repeated captions were far less likely to be hallucinated.}
 }
 
 @inproceedings{uddin2026braintumor,
+  additional_info = {<br>**My contribution:** prepared BRISC2025 (6,000 MRI slices, four classes) with fixed splits and augmentation, matched all 860 tumor test images to expert masks, and trained InceptionV3 with and without CBAM across four seeds (eight models).},
   abbr        = {AISummit},
   bibtex_show = {true},
   selected    = {true},
@@ -38,20 +41,22 @@
   year        = {2026},
   website     = {https://www.linkedin.com/feed/update/urn:li:activity:7515413558340259842/},
   note        = {Accepted, to appear in IEEE Xplore},
-  abstract    = {Attention modules such as CBAM are often added to medical image classifiers on the assumption that they improve accuracy and explanations. The study tests this with two InceptionV3 models that differ only in the CBAM block, repeated over four random seeds on BRISC2025 (6,000 MRI slices, four classes), and scores explanation methods against expert tumor masks. CBAM gave no consistent gain (accuracy 97.3% baseline, 96.6% with CBAM) and about four times more variation between seeds. Its effect on explanations depended on the method used, which shows why single-seed, single-explainer claims are unreliable. My contribution: dataset preparation, matching all 860 tumor test images to their masks, and training all eight models.}
+  abstract    = {Attention modules such as CBAM are often added to medical image classifiers on the assumption that they improve accuracy and explanations. The study tests this with two InceptionV3 models that differ only in the CBAM block, repeated over four random seeds on BRISC2025 (6,000 MRI slices, four classes), and scores explanation methods against expert tumor masks. CBAM gave no consistent gain (accuracy 97.3% baseline, 96.6% with CBAM) and about four times more variation between seeds. Its effect on explanations depended on the method used, which shows why single-seed, single-explainer claims are unreliable.}
 }
 
 @unpublished{alam2027sameeyes,
+  additional_info = {<br>**My contribution:** trained the four encoder variants under matched settings; prepared the POPE-adversarial and COCO evaluation data; ran the look-back gate and peer-model checking experiments.},
   abbr        = {L4DC},
   bibtex_show = {true},
   title       = {Same Eyes, Same Mistakes: Tracing Object Hallucination from Encoder Objectives to Multi-Agent Visual Systems},
   author      = {Alam, Naved and Uddin, Mohammad Areeb and Ahmed, Mohd and Nouman, Mujeeb},
   note        = {Under review at L4DC 2027},
   year        = {2027},
-  abstract    = {Compares four vision-language models that differ only in the vision encoder (CLIP, SigLIP, DINOv2, I-JEPA). A peer model confirmed 84% of hallucinated objects, and the proposed look-back gate raised POPE-adversarial F1 from 0.69–0.78 to 0.85–0.86. My contribution: data and training.}
+  abstract    = {Compares four vision-language models that differ only in the vision encoder (CLIP, SigLIP, DINOv2, I-JEPA). A peer model confirmed 84% of hallucinated objects, and the proposed look-back gate raised POPE-adversarial F1 from 0.69–0.78 to 0.85–0.86.}
 }
 
 @unpublished{uddin2026persists,
+  additional_info = {<br>**My contribution:** built the training corpora; designed and extended the 870-prompt benchmark and CrowS-Pairs evaluation; QLoRA fine-tuning through pre-training, instruction and safety stages; bias scoring, statistics and writing.},
   abbr        = {CCIS},
   bibtex_show = {true},
   title       = {What Persists After Post-Training? A Controlled Multi-Model Study of Anti-Muslim Bias Across LLM Development Stages},
@@ -62,6 +67,7 @@
 }
 
 @unpublished{yawar2026georgetown,
+  additional_info = {<br>**My contribution:** literature search and PRISMA screening; coded systems against the eleven capabilities and built the synthesis tables; wrote sections of the review.},
   abbr        = {CCIS},
   bibtex_show = {true},
   title       = {From Georgetown to Multi-Agent Systems: A Multi-Level Systematic Review of Machine Translation through the Translation Intelligence Continuum},

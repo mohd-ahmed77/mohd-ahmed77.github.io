@@ -7,7 +7,7 @@ category: agentic-ai
 github: https://github.com/Nouman-wp/Zoro-MCPGuard
 ---
 
-**Team project, ETHGlobal Mumbai** · [Showcase](https://ethglobal.com/showcase/zoro-eg0dr) · [Live demo](https://zoro-mcp-guard.vercel.app/) · [GitHub](https://github.com/Nouman-wp/Zoro-MCPGuard)
+**Team project, ETHGlobal Mumbai** · [Showcase](https://ethglobal.com/showcase/zoro-eg0dr) · [Live demo](https://zoro-mcp-guard.vercel.app/) · [GitHub](https://github.com/Nouman-wp/Zoro-MCPGuard) · [Participation certificate](/assets/pdf/ETHGlobal_Mumbai_Certificate.pdf)
 
 **My role:** agentic AI engineer and frontend developer. I added features on the agent side and in the web interface (TypeScript, Next.js, React).
 

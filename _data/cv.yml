@@ -14,6 +14,8 @@ cv:
 
   sections:
     Research interests:
+      - bullet: "Vision-language models (VLMs) and their hallucinations, AI agents, Vision Transformers and hybrid CNN–Transformer models, and computer vision for medical imaging."
+      - bullet: "**Vision Transformers and hybrid CNN–Transformer models:** what attention adds over convolution, and when it really helps."
       - bullet: "**Bias and safety in LLMs:** which harmful associations post-training removes, and which it only hides."
       - bullet: "**Hallucination in vision-language models:** using a model's own hidden states to detect unsupported claims."
       - bullet: "**Trustworthy agentic AI:** how tool-using and multi-agent systems can check actions against independent evidence."

@@ -4,8 +4,17 @@
 email: mohdahmed752390@gmail.com # your email address
 github_username: mohd-ahmed77 # your GitHub user name
 linkedin_username: mohammad-ahmed-094859245 # your LinkedIn user name
+scholar_userid: 04XtFZAAAAAJ # your Google Scholar ID
 cv_pdf: /assets/pdf/Mohd_Ahmed_CV.pdf # path to your CV PDF file
 openreview: # custom social link
   logo: https://openreview.net/favicon.ico
   title: OpenReview
   url: https://openreview.net/profile?id=~MOHD_AHMED1
+kaggle: # custom social link
+  logo: https://www.kaggle.com/static/images/favicon.ico
+  title: Kaggle
+  url: https://www.kaggle.com/mohdahmed752390
+huggingface: # custom social link
+  logo: https://huggingface.co/front/assets/huggingface_logo-noborder.svg
+  title: Hugging Face
+  url: https://huggingface.co/jhu7523

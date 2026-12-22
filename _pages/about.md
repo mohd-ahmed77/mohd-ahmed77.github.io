@@ -31,12 +31,13 @@ I am a co-author of **three accepted papers**, including one at the [Muslims in 
 
 The project that pulled me into research was one where our idea did not work: adding an attention module to a brain-tumor classifier improved accuracy in one random seed and lowered it in three. Since then, the question I care about is not only how well a model scores, but **whether its answer rests on the right evidence**.
 
-**Research interests**
+**Research interests:** vision-language models (VLMs) and their hallucinations, AI agents, Vision Transformers and hybrid CNN–Transformer models, and computer vision for medical imaging.
 
+- **Hallucination in vision-language models**: using a model's own hidden states to detect claims the image does not support.
+- **Agentic AI**: how tool-using and multi-agent systems can check each action against independent evidence before acting.
+- **Vision Transformers and hybrid CNN–Transformer models**: what attention adds over convolution, and when it really helps.
+- **Computer vision for medical imaging**: reliable classifiers whose explanations point to the right evidence.
 - **Bias and safety in LLMs**: which harmful associations post-training removes, and which it only hides.
-- **Hallucination in vision-language models**: using a model's own hidden states to detect unsupported claims.
-- **Trustworthy agentic AI**: how tool-using and multi-agent systems can check actions against independent evidence.
-- **Reliable explainability**: testing whether explanations highlight the right evidence, especially in medical imaging.
 
 I also like to build the systems I study, from [Zoro](https://ethglobal.com/showcase/zoro-eg0dr), a firewall between AI agents and MCP tools, to [Yuki](https://yuki.caspx.in/), a clearing house for swarms of AI agents.
 
