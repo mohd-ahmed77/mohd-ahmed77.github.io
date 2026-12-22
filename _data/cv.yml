@@ -50,8 +50,9 @@ cv:
 
       - title: "One Signal, Two Settings: Cross-Modal Grounding for Object Hallucination Detection under Prompted and Open-Ended Generation"
         summary: "Najeeb Ahmad, **Mohd Ahmed**, Nafisur Rehman, Shahab Saquib Sohail"
-        publisher: ICAIDIET 2026 (accepted)
-        date: 2026-10
+        publisher: RAIT 2027, 7th International Conference on Recent Advances in Information Technology, IIT (ISM) Dhanbad (accepted)
+        date: 2026-12
+        url: https://people.iitism.ac.in/~rait/
 
       - title: "Explainable Brain Tumor Classification Using InceptionV3 With CBAM: A Multi-Seed Controlled Ablation and Mask-Based XAI Evaluation on BRISC2025"
         summary: "Mohammad Areeb Uddin, M.A Mujeeb Nouman, Naved Alam, **Mohd Ahmed**"

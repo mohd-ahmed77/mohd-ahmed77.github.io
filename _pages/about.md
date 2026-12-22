@@ -6,7 +6,8 @@ subtitle: B.Tech Computer Science and Engineering, <a href='https://jamiahamdard
 
 profile:
   align: right
-  image_circular: false # crops the image to make it circular
+  image: prof_pic.jpg
+  image_circular: true # crops the image to make it circular
   more_info: >
     <p>Jamia Hamdard (Deemed to be University)</p>
     <p>New Delhi, India</p>

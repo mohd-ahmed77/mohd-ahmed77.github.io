@@ -15,16 +15,16 @@
   abstract    = {LLMs are known to show anti-Muslim bias in their outputs, but it is unclear where in training the bias enters and which stage suppresses it. The study makes training-data composition an experimental variable and follows one base model (Qwen2.5-0.5B, QLoRA, 4-bit NF4) through pre-training, instruction tuning and safety tuning on three corpora that differ only in the share of negative associations. Corpus composition had no detectable effect at this scale. Instruction tuning cut the bias rate by 60–79%, with the balanced-branch drop significant after Holm correction. Violence and terrorism associations fell to zero, while cultural generalisations persisted even after safety tuning. My contribution: the pooled and deduplicated 16,260-item source data, the three matched corpora, the 300-prompt benchmark and the QLoRA training of nine checkpoints.}
 }
 
-@inproceedings{ahmad2026onesignal,
-  abbr        = {ICAIDIET},
+@inproceedings{ahmad2027onesignal,
+  abbr        = {RAIT},
   bibtex_show = {true},
   selected    = {true},
   title       = {One Signal, Two Settings: Cross-Modal Grounding for Object Hallucination Detection under Prompted and Open-Ended Generation},
   author      = {Ahmad, Najeeb and Ahmed, Mohd and Rehman, Nafisur and Sohail, Shahab Saquib},
-  booktitle   = {ICAIDIET 2026},
-  year        = {2026},
-  website     = {https://www.linkedin.com/feed/update/urn:li:activity:7517194546758242304/},
-  note        = {Accepted, to be published},
+  booktitle   = {7th International Conference on Recent Advances in Information Technology (RAIT 2027), IIT (ISM) Dhanbad},
+  year        = {2027},
+  website     = {https://people.iitism.ac.in/~rait/},
+  note        = {Accepted for presentation, Track 1: AI, Information Systems and Robotic Process Automation},
   abstract    = {Vision-language models often describe objects that are not in the image. Earlier work on detecting this from internal signals focused mostly on models with 7B or more parameters. This study asks whether the same signals exist in small models (2–3B) without training any extra classifier. Comparing hidden states of object tokens with image patches in Qwen2.5-VL-3B and SmolVLM, the grounding signal is present in both: AUROC 0.808 and 0.829 when prompted (POPE), and 0.775 and 0.702 in open captioning (COCO). The best layer and metric differ by model, and objects mentioned consistently across repeated captions were far less likely to be hallucinated. My contribution: the labelled data, the hidden-state scoring pipeline (nine similarity scores) and the layer sweep.}
 }
 
