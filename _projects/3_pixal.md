@@ -3,7 +3,7 @@ layout: page
 title: Pixal
 description: A local-first AI photo manager on the Microsoft Store
 importance: 3
-category: agentic-ai
+category: hackathons
 github: https://github.com/Nouman-wp/pixal-releases
 ---
 

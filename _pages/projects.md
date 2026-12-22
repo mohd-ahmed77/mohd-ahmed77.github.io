@@ -2,10 +2,10 @@
 layout: page
 title: projects
 permalink: /projects/
-description: Things I have built, mostly around AI agents, plus data-analysis work.
+description: Data science & analytics projects, and hackathon / AI builds. Research papers are on the publications page.
 nav: true
 nav_order: 3
-display_categories: [agentic-ai, data-science]
+display_categories: [data-science, hackathons]
 horizontal: false
 ---
 

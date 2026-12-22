@@ -85,6 +85,15 @@ cv:
           - Analysed sales and marketing data to identify demand trends behind partnership decisions.
 
     Projects:
+      - name: "Zepto — Inventory & Pricing Analytics"
+        summary: "PostgreSQL analysis of a 3,731-product catalogue: 453 out-of-stock products (~12%), 51% max / 7.62% average discount, ~₹22.4 lakh available inventory."
+        url: https://github.com/mohd-ahmed77/Zepto_SQL_data_analysis
+      - name: "Customer Churn — Retention Strategy"
+        summary: "SQL, Python and Power BI churn analysis for an OTT subscription business: churn drivers, risk tiers and a targeted retention approach."
+        url: https://github.com/mohd-ahmed77/customer_churn_analysis
+      - name: "Ola Ride-Sharing — Operations & Revenue Analysis"
+        summary: "100,000+ ride records in SQL and Power BI; 5 dashboards with recommendations on pricing, driver incentives and retention."
+        url: https://github.com/mohd-ahmed77/OLA-Data_Analytics-Project
       - name: "Zoro: Firewall for AI Agents"
         summary: "ETHGlobal Mumbai (team). Agentic AI engineer and frontend developer. Security gateway between AI agents and MCP servers that exposes only audited tool versions, checks each call and holds risky actions for human approval."
         url: https://ethglobal.com/showcase/zoro-eg0dr
@@ -135,6 +144,10 @@ cv:
         keywords: [Git, Jupyter, MySQL, PostgreSQL, MongoDB, REST APIs, Power BI]
 
     Certificates:
+      - name: McKinsey.org Forward Program (problem solving, communication, adaptability, digital toolkit)
+        issuer: McKinsey.org
+        date: 2026-12
+        url: https://www.credly.com/badges/24258d7d-8ff7-4112-a0d9-4ac80d649b76
       - name: Complete Data Science and Machine Learning Career Program with AI
         issuer: GeeksforGeeks
         url: https://media.geeksforgeeks.org/certificates/1797250196/02bac91e7788cca03f6c60ab6370659e.pdf

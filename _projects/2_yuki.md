@@ -3,7 +3,7 @@ layout: page
 title: Yuki
 description: A clearing house for AI agent swarms (NEAR Hackathon)
 importance: 2
-category: agentic-ai
+category: hackathons
 github: https://github.com/Nouman-wp/NEAR-Protocol
 ---
 

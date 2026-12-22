@@ -3,7 +3,7 @@ layout: page
 title: Zoro
 description: A firewall between AI agents and MCP tools (ETHGlobal Mumbai)
 importance: 1
-category: agentic-ai
+category: hackathons
 github: https://github.com/Nouman-wp/Zoro-MCPGuard
 ---
 

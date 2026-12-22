@@ -3,7 +3,7 @@ layout: page
 title: GenAI Personal Assistant
 description: A conversational assistant built on the Groq API
 importance: 4
-category: agentic-ai
+category: hackathons
 github: https://github.com/mohd-ahmed77/Groq_Ai-Personal-Assisstant
 ---
 
