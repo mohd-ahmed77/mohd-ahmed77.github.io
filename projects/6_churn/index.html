@@ -10,7 +10,7 @@
         "description": "Churn drivers, risk tiers and retention for an OTT subscription business",
         "headline": "Customer Churn — Retention Strategy",
         
-        "sameAs": ["https://github.com/mohd-ahmed77","https://www.linkedin.com/in/mohammad-ahmed-094859245","https://scholar.google.com/citations?user=04XtFZAAAAAJ",null,"https://openreview.net/profile?id=~MOHD_AHMED1","https://www.kaggle.com/mohdahmed752390","https://huggingface.co/jhu7523"],
+        "sameAs": ["https://github.com/mohd-ahmed77","https://www.linkedin.com/in/mohammad-ahmed-094859245","https://scholar.google.com/citations?user=04XtFZAAAAAJ",null,"https://mohdahmed.netlify.app/","https://openreview.net/profile?id=~MOHD_AHMED1","https://www.kaggle.com/mohdahmed752390","https://huggingface.co/jhu7523"],
         
         "name": "Mohd Ahmed",
         "@context": "https://schema.org"
@@ -41,7 +41,7 @@ ninja.data = [{
     },
   },{id: "nav-publications",
           title: "publications",
-          description: "Accepted papers and work under review, newest first. My name is in bold.",
+          description: "Accepted papers, newest first. My name is in bold.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/publications/";
@@ -197,6 +197,13 @@ ninja.data = [{
         section: 'Socials',
         handler: () => {
           window.open("/assets/pdf/Mohd_Ahmed_CV.pdf", "_blank");
+        },
+      },{
+        id: 'social-portfolio',
+        title: 'Portfolio',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://mohdahmed.netlify.app/", "_blank");
         },
       },{
         id: 'social-openreview',
