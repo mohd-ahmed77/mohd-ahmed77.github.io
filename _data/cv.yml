@@ -124,7 +124,8 @@ cv:
       - name: Agentic AI
         keywords: [AI agents, Model Context Protocol (MCP), tool-use safety, multi-agent systems, AI coding agents]
       - name: Research methods
-        keywords: [controlled ablations, multi-seed experiments, matched-data design, AUROC, bootstrap intervals, McNemar and Wilcoxon tests, Holm correction]
+        keywords:
+          [controlled ablations, multi-seed experiments, matched-data design, AUROC, bootstrap intervals, McNemar and Wilcoxon tests, Holm correction]
       - name: Programming
         keywords: [Python (NumPy, Pandas, Scikit-learn, Matplotlib), SQL, C, C++, Java, JavaScript, TypeScript, React, Next.js]
       - name: Tools
