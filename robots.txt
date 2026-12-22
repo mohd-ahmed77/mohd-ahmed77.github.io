@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://mohd-ahmed77.github.io/sitemap.xml
