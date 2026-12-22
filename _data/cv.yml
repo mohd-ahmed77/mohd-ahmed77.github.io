@@ -1,0 +1,155 @@
+cv:
+  name: Mohd Ahmed
+  label: B.Tech Computer Science student · Trustworthy AI
+  email: mohdahmed752390@gmail.com
+  location: New Delhi, India
+  website: https://mohd-ahmed77.github.io
+  summary: Final-year B.Tech Computer Science student at Jamia Hamdard working on trustworthy AI — how bias, hallucination and unreliable explanations arise in modern models, and how to measure them properly. Co-author of three accepted papers (including one at a NeurIPS 2026 workshop) and three under review.
+
+  social_networks:
+    - network: GitHub
+      username: mohd-ahmed77
+    - network: LinkedIn
+      username: mohammad-ahmed-094859245
+
+  sections:
+    Research interests:
+      - bullet: "**Bias and safety in LLMs:** which harmful associations post-training removes, and which it only hides."
+      - bullet: "**Hallucination in vision-language models:** using a model's own hidden states to detect unsupported claims."
+      - bullet: "**Trustworthy agentic AI:** how tool-using and multi-agent systems can check actions against independent evidence."
+      - bullet: "**Reliable explainability:** testing whether explanations highlight the right evidence, especially in medical imaging."
+
+    Education:
+      - institution: Jamia Hamdard (Deemed to be University)
+        location: New Delhi, India
+        url: https://jamiahamdard.edu/
+        area: Computer Science and Engineering
+        studyType: B.Tech
+        start_date: 2023
+        end_date: 2027
+        highlights:
+          - "CGPA: 8.02/10 after six semesters"
+          - "Semester VI SGPA: 8.54/10"
+          - "Relevant coursework: Pattern Recognition (O, 93/100), Machine Learning (A), Soft Computing (A), Mathematics I (A+), Mathematics II (A), Mathematics III (A+), Design and Analysis of Algorithms (A), Object Oriented Programming (A), Project I (A+)"
+
+      - institution: Jamia Sr. Sec. School
+        location: New Delhi, India
+        area: CBSE Class XII
+        studyType: Senior Secondary
+        start_date: 2021
+        end_date: 2022
+        highlights:
+          - "86.2%"
+
+    Publications:
+      - title: "What Post-Training Suppresses and What Persists: A Controlled Study of Anti-Muslim Bias Across LLM Development Stages"
+        summary: "Mohammad Areeb Uddin, **Mohd Ahmed**, Naved Alam, MA Mujeeb Nouman"
+        publisher: 7th Muslims in ML (MusIML) Workshop at NeurIPS 2026, Sydney (accepted, poster)
+        date: 2026-10
+        url: https://openreview.net/forum?id=cDYak3Ljag
+
+      - title: "One Signal, Two Settings: Cross-Modal Grounding for Object Hallucination Detection under Prompted and Open-Ended Generation"
+        summary: "Najeeb Ahmad, **Mohd Ahmed**, Nafisur Rehman, Shahab Saquib Sohail"
+        publisher: ICAIDIET 2026 (accepted)
+        date: 2026-10
+
+      - title: "Explainable Brain Tumor Classification Using InceptionV3 With CBAM: A Multi-Seed Controlled Ablation and Mask-Based XAI Evaluation on BRISC2025"
+        summary: "Mohammad Areeb Uddin, M.A Mujeeb Nouman, Naved Alam, **Mohd Ahmed**"
+        publisher: AISummit 2026, Bennett University (accepted, IEEE Xplore)
+        date: 2026-10
+
+    Under review:
+      - bullet: "**Same Eyes, Same Mistakes: Tracing Object Hallucination from Encoder Objectives to Multi-Agent Visual Systems.** N. Alam, M. A. Uddin, **M. Ahmed**, M. Nouman. L4DC 2027."
+      - bullet: "**What Persists After Post-Training? A Controlled Multi-Model Study of Anti-Muslim Bias Across LLM Development Stages.** M. A. Uddin, M. Nouman, **M. Ahmed**, N. Alam, N. Ahmad. MusIML 2026 CCIS Proceedings."
+      - bullet: "**From Georgetown to Multi-Agent Systems: A Multi-Level Systematic Review of Machine Translation through the Translation Intelligence Continuum.** M. R. Yawar, **M. Ahmed**, M. A. Uddin, S. S. Sohail, M. Nouman. MusIML 2026 CCIS Proceedings."
+
+    Experience:
+      - company: GeeksforGeeks
+        position: Data Science Trainee and Intern
+        location: Noida, India
+        start_date: 2026-01
+        end_date: 2026-07
+        highlights:
+          - Built repeatable machine learning pipelines in Python (Pandas, NumPy, Scikit-learn) for cleaning, validation, feature engineering and modelling, and checked models with cross-validation.
+          - Carried out exploratory analysis and statistical inference on six real-world case studies, and presented the conclusions to non-technical teams.
+
+      - company: Drymarq
+        position: Frontend and UI/UX Engineer Intern
+        start_date: 2025-05
+        end_date: 2025-08
+        highlights:
+          - Built interactive KPI dashboards and supporting web applications in JavaScript and Node.js.
+          - Analysed sales and marketing data to identify demand trends behind partnership decisions.
+
+    Projects:
+      - name: "Zoro: Firewall for AI Agents"
+        summary: "ETHGlobal Mumbai (team). Agentic AI engineer and frontend developer. Security gateway between AI agents and MCP servers that exposes only audited tool versions, checks each call and holds risky actions for human approval."
+        url: https://ethglobal.com/showcase/zoro-eg0dr
+      - name: "Yuki: Clearing House for AI Agent Swarms"
+        summary: "NEAR Hackathon (team). UI/UX, frontend and agentic AI. 45 agents on the NEAR testnet price work by sealed-bid auction and pay in signed IOUs; netting cut settlement transfers from 68 to 11."
+        url: https://yuki.caspx.in/
+      - name: "Pixal: Local-First AI Photo Manager"
+        summary: "Microsoft Store (team). AI model development for on-device face grouping and content search."
+        url: https://pixal.caspx.in/
+
+    Awards:
+      - title: "2nd place, Bunker Autoresearch, Mumbai"
+        date: 2026-11
+        awarder: Starknet Foundation
+        url: https://luma.com/bunkerautoresearch
+        summary: Team used AI coding agents to shrink STARK proofs in the Stwo prover.
+      - title: "Top 30 of 400+ teams, Code4Cause Hackathon"
+        awarder: NSUT Delhi
+        summary: Retrieve It, a decentralised lost-and-found system.
+      - title: "Republic Day Camp 2019"
+        date: 2019
+        awarder: National Cadet Corps
+        summary: Selected as NCC Sergeant (2017–2021).
+
+    Volunteer:
+      - company: Google Developer Student Clubs, Jamia Hamdard
+        position: Core Team Member
+        start_date: 2023-12
+        end_date: 2024-08
+        highlights:
+          - Helped run technical workshops reaching 300+ students.
+
+    Skills:
+      - name: Deep learning
+        keywords: [CNNs, transfer learning, attention mechanisms (CBAM), InceptionV3, PyTorch, TensorFlow, Keras]
+      - name: LLMs and NLP
+        keywords: [QLoRA/LoRA fine-tuning, 4-bit quantisation, instruction and safety tuning, corpus construction, benchmark design, RAG, LangChain]
+      - name: Multimodal AI
+        keywords: [vision-language models (Qwen2.5-VL, SmolVLM), hidden-state extraction, layer-wise analysis, POPE and COCO benchmarks]
+      - name: Agentic AI
+        keywords: [AI agents, Model Context Protocol (MCP), tool-use safety, multi-agent systems, AI coding agents]
+      - name: Research methods
+        keywords: [controlled ablations, multi-seed experiments, matched-data design, AUROC, bootstrap intervals, McNemar and Wilcoxon tests, Holm correction]
+      - name: Programming
+        keywords: [Python (NumPy, Pandas, Scikit-learn, Matplotlib), SQL, C, C++, Java, JavaScript, TypeScript, React, Next.js]
+      - name: Tools
+        keywords: [Git, Jupyter, MySQL, PostgreSQL, MongoDB, REST APIs, Power BI]
+
+    Certificates:
+      - name: Complete Data Science and Machine Learning Career Program with AI
+        issuer: GeeksforGeeks
+        url: https://media.geeksforgeeks.org/certificates/1797250196/02bac91e7788cca03f6c60ab6370659e.pdf
+      - name: Mathematics for Data Science
+        issuer: Udemy
+        url: https://www.udemy.com/certificate/UC-31f157db-9001-48cb-a4f7-8611576cc3f6/
+      - name: Google Advanced Data Analytics
+        issuer: Coursera
+        url: https://www.coursera.org/account/accomplishments/specialization/certificate/S5MI7M77UK4A
+      - name: Google Business Intelligence
+        issuer: Coursera
+        url: https://www.coursera.org/account/accomplishments/specialization/9HN8PKWFG4RF
+      - name: IBM Python for Data Science
+        issuer: IBM
+        url: https://courses.gfg.skillsnetwork.site/certificates/b2f5a618f02349d4a64179b281f8a8b2
+      - name: SQL (Advanced)
+        issuer: HackerRank
+        url: https://www.hackerrank.com/certificates/45a65c453651
+
+    Languages:
+      - name: Spoken
+        summary: English, Hindi, Urdu
