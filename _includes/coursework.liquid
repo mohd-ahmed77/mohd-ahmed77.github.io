@@ -1,0 +1,160 @@
+{% assign cw = site.data.coursework %}
+<div class="cw">
+  <div class="cw-views" role="group" aria-label="Group courses by">
+    <button type="button" data-view="cw-area" aria-pressed="true">By subject</button>
+    <button type="button" data-view="cw-semester" aria-pressed="false">By semester</button>
+  </div>
+  <section id="cw-area" aria-label="Courses by subject">
+    {% for area in cw.areas %}
+      <div class="cw-group">
+        <div class="cw-head">
+          <h3>{{ area }}</h3>
+        </div>
+        <ul>
+          {% for s in cw.semesters %}
+            {% for c in s.courses %}
+              {% if c.area == area %}
+                <li>
+                  <span>
+                    {{- c.title -}}
+                    {%- if c.lab %}
+                      <span class="cw-muted">(with lab)</span>
+                    {%- endif -%}
+                  </span>
+                  <span class="cw-tag">{{ s.name }} · {{ c.code }}</span>
+                </li>
+              {% endif %}
+            {% endfor %}
+          {% endfor %}
+        </ul>
+      </div>
+    {% endfor %}
+  </section>
+  <section id="cw-semester" aria-label="Courses by semester" hidden>
+    {% for s in cw.semesters %}
+      <div class="cw-group">
+        <div class="cw-head">
+          <h3>{{ s.name }}</h3>
+          <p>
+            {{ s.term -}}
+            {%- if s.current %}
+              <span class="cw-current">current</span>
+            {%- endif %}
+          </p>
+        </div>
+        <ul>
+          {% for c in s.courses %}
+            <li>
+              <span>
+                {{- c.title -}}
+                {%- if c.lab %}
+                  <span class="cw-muted">(with lab)</span>
+                {%- endif -%}
+              </span>
+              <span class="cw-tag">
+                {{- c.code -}}
+                {%- if c.lab %}, {{ c.lab | remove: 'BTCSE' }}{% endif -%}
+              </span>
+            </li>
+          {% endfor %}
+        </ul>
+      </div>
+    {% endfor %}
+  </section>
+</div>
+<style>
+  .cw-views {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+  }
+  .cw-views button {
+    padding: 0.3rem 0.85rem;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 6px;
+    background: none;
+    color: var(--global-text-color);
+    font-size: 0.9rem;
+    cursor: pointer;
+  }
+  .cw-views button:hover {
+    border-color: var(--global-theme-color);
+  }
+  .cw-views button[aria-pressed='true'] {
+    border-color: var(--global-theme-color);
+    color: var(--global-theme-color);
+    font-weight: 600;
+  }
+  .cw-group {
+    display: grid;
+    grid-template-columns: 13rem 1fr;
+    gap: 0.5rem 2rem;
+    padding: 1.25rem 0;
+    border-top: 1px solid var(--global-divider-color);
+  }
+  .cw-head h3 {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 600;
+  }
+  .cw-head p {
+    margin: 0.25rem 0 0;
+    font-size: 0.9rem;
+    color: var(--global-text-color-light);
+  }
+  .cw-current {
+    margin-left: 0.35rem;
+    padding: 0.05rem 0.45rem;
+    border: 1px solid var(--global-theme-color);
+    border-radius: 99px;
+    font-size: 0.75rem;
+    color: var(--global-theme-color);
+  }
+  .cw ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .cw li {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+    margin: 0;
+    padding: 0.25rem 0;
+  }
+  .cw-muted,
+  .cw-tag {
+    color: var(--global-text-color-light);
+  }
+  .cw-tag {
+    flex: none;
+    font-size: 0.82rem;
+    text-align: right;
+  }
+  @media (max-width: 700px) {
+    .cw-group {
+      grid-template-columns: 1fr;
+    }
+  }
+  @media (max-width: 480px) {
+    .cw li {
+      flex-direction: column;
+      gap: 0;
+    }
+    .cw-tag {
+      text-align: left;
+    }
+  }
+</style>
+<script>
+  document.querySelectorAll('.cw-views button').forEach(function (button, i, all) {
+    button.addEventListener('click', function () {
+      all.forEach(function (other) {
+        var on = other === button;
+        other.setAttribute('aria-pressed', String(on));
+        document.getElementById(other.dataset.view).hidden = !on;
+      });
+    });
+  });
+</script>

@@ -14,7 +14,7 @@ profile:
     <p><a href="mailto:mohdahmed752390@gmail.com">mohdahmed752390@gmail.com</a></p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+social: false # profile links are shown under the introduction instead (_includes/profiles.liquid)
 
 announcements:
   enabled: true # includes a list of news items
@@ -31,6 +31,8 @@ I am a co-author of **three accepted papers**, including one at the [Muslims in 
 
 The project that pulled me into research was one where our idea did not work: adding an attention module to a brain-tumor classifier improved accuracy in one random seed and lowered it in three. Since then, the question I care about is not only how well a model scores, but **whether its answer rests on the right evidence**.
 
+{% include profiles.liquid %}
+
 **Research interests:** vision-language models (VLMs) and their hallucinations, AI agents, Vision Transformers and hybrid CNN–Transformer models, and computer vision for medical imaging.
 
 - **Hallucination in vision-language models**: using a model's own hidden states to detect claims the image does not support.
@@ -42,3 +44,7 @@ The project that pulled me into research was one where our idea did not work: ad
 I also like to build the systems I study, from [Zoro](https://ethglobal.com/showcase/zoro-eg0dr), a firewall between AI agents and MCP tools, to [Yuki](https://yuki.caspx.in/), a clearing house for swarms of AI agents.
 
 I am seeking a **fully funded, research-based MS or PhD in Artificial Intelligence**, starting after I graduate in 2027, to study why these failures occur inside models and how training can prevent them.
+
+<h2>education</h2>
+
+{% include education.liquid %}

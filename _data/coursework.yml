@@ -1,0 +1,74 @@
+# B.Tech coursework at Jamia Hamdard, used by _pages/coursework.md.
+# `lab` is the code of the matching lab course.
+areas:
+  - AI and Machine Learning
+  - Computer Science
+  - Programming and Projects
+  - Mathematics
+  - Physical Sciences and Electronics
+  - Humanities and Professional Studies
+semesters:
+  - name: Semester I
+    term: 2023–24, odd
+    courses:
+      - { code: BTCSE101, title: "Applied Physics I", area: Physical Sciences and Electronics, lab: BTCSE105 }
+      - { code: BTCSE102, title: "Mathematics I", area: Mathematics }
+      - { code: BTCSE103, title: "Basic Electrical Engineering", area: Physical Sciences and Electronics, lab: BTCSE106 }
+      - { code: BTCSE104, title: "Engineering Graphics and Design", area: Physical Sciences and Electronics, lab: BTCSE107 }
+      - { code: BTCSE108, title: "Essence of Indian Traditional Knowledge", area: Humanities and Professional Studies }
+  - name: Semester II
+    term: 2023–24, even
+    courses:
+      - { code: BTCSE201, title: "Applied Physics II", area: Physical Sciences and Electronics, lab: BTCSE206 }
+      - { code: BTCSE202, title: "Mathematics II", area: Mathematics }
+      - { code: BTCSE203, title: "Programming for Problem Solving", area: Programming and Projects, lab: BTCSE207 }
+      - { code: BTCSE204, title: "Workshop / Manufacturing Practices", area: Physical Sciences and Electronics, lab: BTCSE208 }
+      - { code: BTCSE205, title: "English Language", area: Humanities and Professional Studies, lab: BTCSE209 }
+      - { code: BTCSE210, title: "Basic Engineering Mechanics", area: Physical Sciences and Electronics }
+      - { code: BTCSE211, title: "Environmental Sciences", area: Humanities and Professional Studies }
+  - name: Semester III
+    term: 2024–25, odd
+    courses:
+      - { code: BTCSE301, title: "Software Engineering", area: Computer Science, lab: BTCSE307 }
+      - { code: BTCSE302, title: "Chemistry", area: Physical Sciences and Electronics }
+      - { code: BTCSE303, title: "Data Structures and Algorithms", area: Computer Science, lab: BTCSE308 }
+      - { code: BTCSE304, title: "Analog and Digital Electronics", area: Physical Sciences and Electronics, lab: BTCSE309 }
+      - { code: BTCSE305, title: "IT Workshop (Scilab / MATLAB)", area: Programming and Projects, lab: BTCSE310 }
+      - { code: BTCSE306, title: "Humanities I (Effective Technical Communication)", area: Humanities and Professional Studies }
+      - { code: BTCSE311, title: "Mathematics III", area: Mathematics }
+  - name: Semester IV
+    term: 2024–25, even
+    courses:
+      - { code: BTCSE401, title: "Discrete Mathematics", area: Mathematics }
+      - { code: BTCSE402, title: "Computer Organization and Architecture", area: Computer Science, lab: BTCSE406 }
+      - { code: BTCSE403, title: "Operating Systems", area: Computer Science, lab: BTCSE406 }
+      - { code: BTCSE404, title: "Design and Analysis of Algorithms", area: Computer Science, lab: BTCSE407 }
+      - { code: BTCSE405, title: "Object Oriented Programming", area: Programming and Projects, lab: BTCSE408 }
+      - { code: BTCSE409, title: "Disaster Management", area: Humanities and Professional Studies }
+  - name: Semester V
+    term: 2025–26, odd
+    courses:
+      - { code: BTCSE501, title: "System Software", area: Computer Science }
+      - { code: BTCSE502, title: "Database Management Systems", area: Computer Science, lab: BTCSE507 }
+      - { code: BTCSE503, title: "Formal Language and Automata Theory", area: Computer Science }
+      - { code: BTCSE504, title: "Java Programming", area: Programming and Projects, lab: BTCSE508 }
+      - { code: BTCSE505, title: "Humanities II (Professional Practice, Law and Ethics)", area: Humanities and Professional Studies }
+      - { code: BTCSE509, title: "Constitution of India", area: Humanities and Professional Studies }
+      - { code: BTCSEDED13, title: "Machine Learning", area: AI and Machine Learning }
+  - name: Semester VI
+    term: 2025–26, even
+    courses:
+      - { code: BTCSE601, title: "Project I", area: Programming and Projects }
+      - { code: BTCSE602, title: "Compiler Design", area: Computer Science, lab: BTCSE604 }
+      - { code: BTCSE603, title: "Computer Networks", area: Computer Science, lab: BTCSE605 }
+      - { code: BTCSEDED22, title: "Soft Computing", area: AI and Machine Learning }
+      - { code: BTCSEDED32, title: "Pattern Recognition", area: AI and Machine Learning }
+      - { code: BTCSEOE12, title: "Soft Skills and Interpersonal Communication", area: Humanities and Professional Studies }
+  - name: Semester VII
+    term: 2026–27, odd
+    current: true
+    courses:
+      - { code: BTCSE701, title: "Project II", area: Programming and Projects }
+      - { code: BTCSE702, title: "Advanced Java", area: Programming and Projects }
+      - { code: BTCSE703, title: "Data Encryption and Compression", area: Computer Science }
+      - { code: BTCSE704, title: "Advanced Database Management System", area: Computer Science }

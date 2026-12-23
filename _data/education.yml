@@ -1,0 +1,22 @@
+# Education entries shown on the home page, newest first.
+- degree: B.Tech in Computer Science and Engineering
+  school: Jamia Hamdard
+  url: https://jamiahamdard.edu/
+  place: New Delhi, India
+  period: 2023 – 2027 (expected)
+  logo: jamia-hamdard.png
+- degree: Class XII
+  detail: Physics, Chemistry, Mathematics and Computer Science
+  result: First Division with Distinction
+  school: Jamia Senior Secondary School
+  url: https://jmi.ac.in/ACADEMICS/School/Jamia-Senior-Secondary-School(Morning-Shift)/Introduction
+  place: New Delhi, India
+  period: "2022"
+  logo: jamia-millia-islamia.svg
+- degree: Class X
+  result: First Division with Distinction
+  school: Jamia Senior Secondary School
+  url: https://jmi.ac.in/ACADEMICS/School/Jamia-Senior-Secondary-School(Morning-Shift)/Introduction
+  place: New Delhi, India
+  period: "2020"
+  logo: jamia-millia-islamia.svg

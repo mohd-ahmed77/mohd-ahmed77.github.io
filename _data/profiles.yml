@@ -1,0 +1,11 @@
+# Profile links shown with logos under the introduction on the home page.
+# Logos live in assets/img/logos/. Set dark_invert for black logos.
+- { label: Email, logo: email.svg, url: "mailto:mohdahmed752390@gmail.com" }
+- { label: Google Scholar, logo: google-scholar.svg, url: "https://scholar.google.com/citations?user=04XtFZAAAAAJ" }
+- { label: OpenReview, logo: openreview.png, url: "https://openreview.net/profile?id=~MOHD_AHMED1" }
+- { label: GitHub, logo: github.svg, url: "https://github.com/mohd-ahmed77", dark_invert: true }
+- { label: LinkedIn, logo: linkedin.svg, url: "https://www.linkedin.com/in/mohammad-ahmed-094859245" }
+- { label: Kaggle, logo: kaggle.svg, url: "https://www.kaggle.com/mohdahmed752390" }
+- { label: Hugging Face, logo: huggingface.svg, url: "https://huggingface.co/jhu7523" }
+- { label: CV, logo: cv.svg, url: /assets/pdf/Mohd_Ahmed_CV.pdf }
+- { label: Portfolio, logo: portfolio.svg, url: "https://mohdahmed.netlify.app/" }

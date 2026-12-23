@@ -1,0 +1,74 @@
+<ul class="edu">
+  {% for e in site.data.education %}
+    <li>
+      <span class="edu-when">{{ e.period }}</span>
+      <div class="edu-main">
+        <h3>{{ e.degree }}</h3>
+        {% if e.detail %}
+          <p>{{ e.detail }}</p>
+        {% endif %}
+        {% if e.result %}
+          <p>
+            <strong>{{ e.result }}</strong>
+          </p>
+        {% endif %}
+        <p class="edu-school">
+          <a href="{{ e.url }}">{{ e.school }}</a>, {{ e.place }}
+        </p>
+      </div>
+      <img src="{{ '/assets/img/logos/' | append: e.logo | relative_url }}" alt="">
+    </li>
+  {% endfor %}
+</ul>
+<p><a href="{{ '/coursework/' | relative_url }}">Coursework by subject and semester</a></p>
+<style>
+  .edu {
+    margin: 0 0 0.75rem !important;
+    padding: 0 !important;
+    list-style: none;
+  }
+  .edu li {
+    display: grid;
+    grid-template-columns: 7.5rem 1fr 4.5rem;
+    gap: 1rem;
+    align-items: center;
+    margin: 0;
+    padding: 0.9rem 0;
+    border-top: 1px solid var(--global-divider-color);
+  }
+  .edu-when {
+    align-self: start;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: var(--global-text-color-light);
+  }
+  .edu h3 {
+    margin: 0;
+    font-size: 1.05rem;
+    font-weight: 600;
+  }
+  .edu p {
+    margin: 0.1rem 0 0;
+  }
+  .edu-school {
+    color: var(--global-text-color-light);
+  }
+  .edu img {
+    width: 4.5rem;
+    height: 4.5rem;
+    object-fit: contain;
+  }
+  @media (max-width: 576px) {
+    .edu li {
+      grid-template-columns: 1fr 3.5rem;
+      gap: 0.15rem 1rem;
+    }
+    .edu-when {
+      grid-column: 1 / -1;
+    }
+    .edu img {
+      width: 3.5rem;
+      height: 3.5rem;
+    }
+  }
+</style>

@@ -34,14 +34,23 @@ cv:
           - "Semester VI SGPA: 8.54/10"
           - "Relevant coursework: Pattern Recognition (O, 93/100), Machine Learning (A), Soft Computing (A), Mathematics I (A+), Mathematics II (A), Mathematics III (A+), Design and Analysis of Algorithms (A), Object Oriented Programming (A), Project I (A+)"
 
-      - institution: Jamia Sr. Sec. School
+      - institution: Jamia Senior Secondary School
         location: New Delhi, India
         area: CBSE Class XII
         studyType: Senior Secondary
         start_date: 2021
         end_date: 2022
         highlights:
-          - "86.2%"
+          - "First Division with Distinction, 86.2%"
+          - "Subjects: Physics, Chemistry, Mathematics and Computer Science"
+
+      - institution: Jamia Senior Secondary School
+        location: New Delhi, India
+        area: Class X
+        studyType: Secondary
+        date: 2020
+        highlights:
+          - "First Division with Distinction"
 
     Publications:
       - title: "What Post-Training Suppresses and What Persists: A Controlled Study of Anti-Muslim Bias Across LLM Development Stages"
