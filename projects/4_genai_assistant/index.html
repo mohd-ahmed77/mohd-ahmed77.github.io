@@ -21,7 +21,154 @@
   }
 </style> <link rel="stylesheet" href="/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="data:image/svg+xml,&lt;svg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20100%20100%22&gt;&lt;text%20y=%22.9em%22%20font-size=%2290%22&gt;%F0%9F%A7%A0&lt;/text&gt;&lt;/svg&gt;"> <link rel="stylesheet" href="/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://mohd-ahmed77.github.io/projects/4_genai_assistant/"> <script src="/assets/js/theme.js?v=5286c3e4c334d0ecb8fc0c40ff4fa7ec"></script> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
     initTheme();
-  </script> </head> <body class="fixed-top-nav "> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/"> <span class="font-weight-bold">Mohd</span> Ahmed </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/">about </a> </li> <li class="nav-item "> <a class="nav-link" href="/publications/">publications </a> </li> <li class="nav-item active"> <a class="nav-link" href="/projects/">projects <span class="sr-only">(current)</span> </a> </li> <li class="nav-item "> <a class="nav-link" href="/repositories/">repositories </a> </li> <li class="nav-item "> <a class="nav-link" href="/cv/">CV </a> </li> <li class="nav-item "> <a class="nav-link" href="/news/">news </a> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title">GenAI Personal Assistant</h1> <p class="post-description">A conversational assistant built on the Groq API</p> </header> <article> <p><strong>Python · Groq API · LLMs</strong> · <a href="https://github.com/mohd-ahmed77/Groq_Ai-Personal-Assisstant" rel="external nofollow noopener" target="_blank">GitHub</a></p> <p>A conversational assistant with structured prompting and multi-turn memory, built on fast LLM inference through the Groq API.</p> </article> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Mohd Ahmed. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. Last updated: December 22, 2026. </div> </footer> <script>
+  </script> </head> <body class="fixed-top-nav "> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/"> <span class="font-weight-bold">Mohd</span> Ahmed </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/">about </a> </li> <li class="nav-item "> <a class="nav-link" href="/publications/">publications </a> </li> <li class="nav-item "> <a class="nav-link" href="/coursework/">coursework </a> </li> <li class="nav-item active"> <a class="nav-link" href="/projects/">projects <span class="sr-only">(current)</span> </a> </li> <li class="nav-item "> <a class="nav-link" href="/repositories/">repositories </a> </li> <li class="nav-item "> <a class="nav-link" href="/cv/">CV </a> </li> <li class="nav-item "> <a class="nav-link" href="/news/">news </a> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title">GenAI Personal Assistant</h1> <p class="post-description">A conversational assistant built on the Groq API</p> </header> <article> <p><strong>Python · Groq API · LLMs</strong> · <a href="https://github.com/mohd-ahmed77/Groq_Ai-Personal-Assisstant" rel="external nofollow noopener" target="_blank">GitHub</a></p> <p>A conversational assistant with structured prompting and multi-turn memory, built on fast LLM inference through the Groq API.</p> </article> </div> </div> <a class="curl" href="https://mohdahmed.netlify.app/" aria-label="Visit my main website, mohdahmed.netlify.app" rel="external nofollow noopener" target="_blank"> <svg viewbox="0 0 100 100" aria-hidden="true"> <defs> <radialgradient id="curl-under" cx="100" cy="0" r="95" gradientunits="userSpaceOnUse"> <stop offset="0" stop-color="#2b2f2e"></stop><stop offset="0.55" stop-color="#0b0c0c"></stop><stop offset="1" stop-color="#000"></stop> </radialgradient> <lineargradient id="curl-paper" x1="25" y1="68" x2="63" y2="33" gradientunits="userSpaceOnUse"> <stop class="p1" offset="0"></stop><stop class="p1" offset="0.22"></stop><stop class="p2" offset="0.55"></stop><stop class="p3" offset="0.8"></stop><stop class="p4" offset="1"></stop> </lineargradient> <filter id="curl-blur" x="-30%" y="-30%" width="160%" height="160%"><fegaussianblur stddeviation="3.2"></fegaussianblur></filter> <clippath id="curl-clip"><path class="under" d="M0 0C44 4 95 54 100 100L100 0Z"></path></clippath> <clippath id="curl-page"><path d="M-40 0H100V140H-40Z"></path></clippath> </defs> <g clip-path="url(#curl-page)"><path class="flap cast" d="M0 0C44 4 95 54 100 100C94 75 68 61 28 63C32 35 19 5 0 0Z" filter="url(#curl-blur)"></path></g> <path class="under hit" d="M0 0C44 4 95 54 100 100L100 0Z" fill="url(#curl-under)"></path> <g clip-path="url(#curl-clip)"><path class="edge" d="M0 0C44 4 95 54 100 100" filter="url(#curl-blur)"></path></g> <g class="arrow"><path d="M76 25 87 14M78 13.500H87.500V23"></path></g> <g class="label" transform="translate(100 0) rotate(45)"> <text y="23">portfolio</text> <text class="big" y="37">Visit main site</text> </g> <path class="flap hit" d="M0 0C44 4 95 54 100 100C94 75 68 61 28 63C32 35 19 5 0 0Z" fill="url(#curl-paper)"></path> </svg> </a> <style>
+  .curl {
+    --size: 10rem;
+    --rest: 0.51;
+    position: fixed;
+    top: 0;
+    right: 0;
+    z-index: 1031;
+    width: var(--size);
+    height: var(--size);
+    pointer-events: none;
+    transform: scale(var(--rest));
+    transform-origin: 100% 0;
+    transition: transform 0.6s cubic-bezier(0.3, 1.35, 0.5, 1);
+  }
+  .curl svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+  }
+  .curl .hit {
+    pointer-events: auto;
+  }
+  .curl path {
+    transition: d 0.6s cubic-bezier(0.3, 1.35, 0.5, 1);
+  }
+  .curl .edge {
+    fill: none;
+    stroke: #000;
+    stroke-width: 9;
+  }
+  .curl .flap {
+    d: path('M0 0C44 4 95 54 100 100C92 78 72 58 36 57C38 32 20 6 0 0Z');
+  }
+  .curl .cast {
+    fill: #000;
+    opacity: 0.3;
+    transform: translate(-2px, 3px);
+  }
+  .curl .p1 {
+    stop-color: #fff;
+  }
+  .curl .p2 {
+    stop-color: #d5d9d7;
+  }
+  .curl .p3 {
+    stop-color: #8d9491;
+  }
+  .curl .p4 {
+    stop-color: #bcc2bf;
+  }
+  [data-theme='dark'] .curl .p1 {
+    stop-color: #dfe5e2;
+  }
+  [data-theme='dark'] .curl .p2 {
+    stop-color: #a4ada9;
+  }
+  [data-theme='dark'] .curl .p3 {
+    stop-color: #59625e;
+  }
+  [data-theme='dark'] .curl .p4 {
+    stop-color: #87908c;
+  }
+  .curl .arrow {
+    fill: none;
+    stroke: #fff;
+    stroke-width: 3.4;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    transition: opacity 0.2s;
+  }
+  .curl .label {
+    fill: #fff;
+    font-family: inherit;
+    text-anchor: middle;
+    opacity: 0;
+    transition: opacity 0.15s;
+  }
+  .curl text {
+    font-size: 7px;
+    fill: #aeb6b3;
+  }
+  .curl .big {
+    font-size: 8.4px;
+    font-weight: 600;
+    fill: #fff;
+  }
+  .curl:is(:hover, :focus-visible, .peek) {
+    transform: none;
+  }
+  .curl:is(:hover, :focus-visible, .peek) .flap {
+    d: path('M0 0C44 4 95 54 100 100C94 74 66 62 24 66C30 36 18 4 0 0Z');
+  }
+  .curl:is(:hover, :focus-visible, .peek) .arrow {
+    opacity: 0;
+  }
+  .curl:is(:hover, :focus-visible, .peek) .label {
+    opacity: 1;
+    transition: opacity 0.3s 0.2s;
+  }
+  .curl:active {
+    transform: scale(1.05);
+  }
+  .curl.peek .hit {
+    pointer-events: none;
+  }
+  @media (max-width: 1199px) {
+    .curl {
+      --rest: 0.44;
+      top: 56px;
+      z-index: 1019;
+    }
+  }
+  @media (max-width: 576px) {
+    .curl {
+      --size: 9rem;
+      --rest: 0.38;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .curl,
+    .curl * {
+      transition: none !important;
+    }
+  }
+  @media print {
+    .curl {
+      display: none;
+    }
+  }
+</style> <script>
+  (function () {
+    var curl = document.querySelector('.curl');
+    var seen = true;
+    try {
+      seen = !!sessionStorage.getItem('curl');
+      sessionStorage.setItem('curl', '1');
+    } catch (e) {}
+    if (seen || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    setTimeout(function () {
+      curl.classList.add('peek');
+    }, 900);
+    setTimeout(function () {
+      curl.classList.remove('peek');
+    }, 2900);
+  })();
+</script> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Mohd Ahmed. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. Last updated: December 23, 2026. </div> </footer> <script>
   window.alFolio = {
     compatBootstrap: false
   };
@@ -45,6 +192,13 @@ ninja.data = [{
           section: "Navigation",
           handler: () => {
             window.location.href = "/publications/";
+          },
+        },{id: "nav-coursework",
+          title: "coursework",
+          description: "Courses from my B.Tech in Computer Science and Engineering at Jamia Hamdard, Semester I to Semester VII (current).",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/coursework/";
           },
         },{id: "nav-projects",
           title: "projects",
